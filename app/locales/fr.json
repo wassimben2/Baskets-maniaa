@@ -1,0 +1,38 @@
+{
+  "hero": {
+    "line1": "Trouvez Ici",
+    "line2": "L'ensemble de Vos",
+    "sneakers": "Sneakers",
+    "line4": "En Un Seul Endroit",
+    "shopNow": "Achetez Ici!",
+    "seeCollection": "Voir la Collection",
+    "bestSeller": "Nos Meilleures Ventes",
+    "languageButton": "Français"
+  },
+  "nav": {
+    "home": "Accueil",
+    "sneakers": "Baskets",
+    "accessories": "Accessoires",
+    "contact": "Contact",
+    "about": "À propos",
+    "admin": "Admin",
+    "privacy": "Politique de confidentialité"
+  },
+    "bestsellers":{
+        "hoverText": "Voir les détails",
+        "Rating": "Évaluation"
+    },
+    "Footer":{
+        "description":"Votre destination ultime pour les sneakers. Trouvez toutes vos sneakers préférées en un seul endroit.",
+        "NeedHelp":"Besoin d'aide ?",
+        "Contact" : "Envoyez-nous un message et nous vous répondrons bientôt.",
+        "Email":"Votre adresse e-mail",
+        "SendButton":"Envoyer",
+        "copyright":"© {year} Baskets Mania · E-commerce de sneakers. Tous droits réservés.",
+        "privacy":"Politique de confidentialité",
+        "terms":"Conditions d'utilisation",
+        "Refund":"Politique de remboursement",
+        "Shipping":"Politique d'expédition"
+    
+}
+}

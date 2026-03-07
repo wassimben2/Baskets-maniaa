@@ -1,0 +1,141 @@
+{
+  "hero": {
+    "line1": "Find All Of",
+    "line2": "Your Favorite",
+    "sneakers": "Sneakers",
+    "line4": "In One Place",
+    "shopNow": "Shop Now",
+    "seeCollection": "See Collection",
+    "bestSeller": "Our Best Sellers"
+  },
+  "nav": {
+    "home": "Home",
+    "sneakers": "Sneakers",
+    "accessories": "Accessories",
+    "contact": "Contact",
+    "about": "About Us",
+    "admin": "Admin",
+    "privacy": "Privacy Policy"
+  },
+  "bestsellers": {
+    "hoverText": "View Details",
+    "Rating": "Rating",
+    "promotion": "Promotion"
+  },
+  "Footer": {
+    "description": "Your ultimate sneaker destination. Find all your favorite sneakers in one place.",
+    "NeedHelp": "Need Help?",
+    "Contact": "Send us a message and we'll get back to you soon.",
+    "Email": "Your Email Address",
+    "SendButton": "Send",
+    "copyright": "© {year} Baskets Mania · Sneaker e-commerce. All rights reserved.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Use",
+    "Refund": "Refund Policy",
+    "Shipping": "Shipping Policy"
+  },
+  "contact": {
+    "title": "Contact",
+    "highlight": "Us",
+    "subtitle": "Need help with your order? Send us a message.",
+    "namePlaceholder": "Your name",
+    "emailPlaceholder": "Your email",
+    "messagePlaceholder": "Your message",
+    "submit": "Send Message",
+    "whatsapp": "Contact on WhatsApp"
+  },
+  "sneakersPage": {
+    "filter": "FILTER",
+    "searchPlaceholder": "Search sneakers...",
+    "categories": "CATEGORIES",
+    "all": "All",
+    "men": "Men",
+    "women": "Women",
+    "kids": "Kids",
+    "status": "STATUS",
+    "promotions": "Promotions",
+    "outOfStock": "Out of Stock",
+    "newArrivals": "New Arrivals",
+    "bestSellers": "Best Sellers",
+    "model": "MODEL",
+    "brand": "BRAND",
+    "results": "RESULTS",
+    "sortBy": "Sort By:",
+    "popular": "Popular",
+    "newest": "Newest",
+    "priceLowHigh": "Price: Low to High",
+    "priceHighLow": "Price: High to Low",
+    "loadingProducts": "Loading products..."
+  },
+  "productPage": {
+    "loadingProduct": "Loading product...",
+    "notFound": "Sneaker not found"
+  },
+  "productForm": {
+    "chooseSize": "Choose your size",
+    "cart": "Your cart",
+    "price": "Price:",
+    "size": "Size:",
+    "quantity": "Qty:",
+    "total": "Total",
+    "namePlaceholder": "Enter your first name",
+    "phonePlaceholder": "Enter your phone number",
+    "cityPlaceholder": "Enter your wilaya",
+    "communePlaceholder": "Enter your commune",
+    "orderNow": "Order now",
+    "orderWhatsapp": "Order via WhatsApp",
+    "requiredFields": "Please fill in all required fields.",
+    "orderFailed": "Failed to place order. Please try again.",
+    "orderSuccess": "Order placed successfully! We will contact you soon.",
+    "whatsappSuccess": "Message sent to WhatsApp! We will contact you soon.",
+    "whatsappMessage": "Hello, I am interested in {{title}}, quantity: {{quantity}}, size: {{size}}, total price: {{totalPrice}} DA."
+  },
+  "privacy": {
+    "title": "Privacy Policy",
+    "updatedLabel": "Last updated:",
+    "updatedDate": "March 5, 2026",
+    "intro": "This policy explains how Baskets Mania collects, uses, and protects your personal information when you use our services.",
+    "tocTitle": "Table of Contents",
+    "toc1": "I. Data Collection",
+    "toc2": "II. Data Sharing",
+    "toc3": "III. Your Rights",
+    "toc4": "IV. Data Retention",
+    "toc5": "V. Contact",
+    "emailLabel": "Email:",
+    "addressLabel": "Address:",
+    "sections": {
+      "collect": {
+        "title": "I. Data Collection",
+        "p1": "We collect personal information when you place orders, contact support, or use site features.",
+        "p2": "We may combine data from your interactions to improve your experience."
+      },
+      "share": {
+        "title": "II. Data Sharing",
+        "p1": "We may share data with trusted service providers only when necessary.",
+        "b1": "Payment and delivery operations",
+        "b2": "Legal compliance",
+        "b3": "Security and fraud prevention"
+      },
+      "rights": {
+        "title": "III. Your Rights",
+        "p1": "Depending on your region, you may request:",
+        "b1": "Access to your personal data",
+        "b2": "Correction of inaccurate data",
+        "b3": "Deletion of your data",
+        "b4": "A copy of your data"
+      },
+      "retention": {
+        "title": "IV. Data Retention",
+        "p1": "We keep data only for as long as needed to provide services and meet legal obligations."
+      },
+      "contact": {
+        "title": "V. Contact",
+        "p1": "For privacy questions, contact us using the details below."
+      },
+      "contactBox": {
+        "title": "Need Help?",
+        "p1": "You can contact us at any time for privacy-related requests."
+      }
+    }
+  }
+}
